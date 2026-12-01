@@ -57,13 +57,13 @@
 ]
 },
   {
-"id": "Asia Cup U19",
-"name": "AsiaCup Willow",
-"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1c-K58j28C_nnaNeXVHwkT-1k34aGR3SJ33mdBu6s7QjGG1K-LRjBC6s&s=10",
+"id": "ILT20",
+"name": "ILT20",
+"image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Nj7rmsIbb5QrdADM98Wt5dT-ovFYI390SJQfV0s6Z9hKBWQLo3Cbi8o&s=10",
 "streams": [
 {
 "name": "play",
-"url": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+"url": "https://tvsen5.aynaott.com/willowhd/tracks-v1a1/mono.ts.m3u8"
 }
 ]
 },
