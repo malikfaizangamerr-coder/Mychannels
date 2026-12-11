@@ -2,9 +2,9 @@
 "version": 1,
 "channels": [
 {
-  "id": "IndvNZ",
+  "id": "AusvNZ",
   "name": "IndVNZ",
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb025-6G0L23tMZKWXtzwAPdsYLUJJLpSH3pwEV0EofIJBfEIlandc5mQ&s=10",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa7vJVgmtJ-XVnCJHMcyByGOorsy999_I3A8BaiC8UtA&s=10",
   "streams": [
     {
       "name": "Watch Live",
@@ -63,7 +63,7 @@
 "streams": [
 {
 "name": "play",
-"url": "https://tvsen5.aynaott.com/willowhd/tracks-v1a1/mono.ts.m3u8"
+"url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8"
 }
 ]
 },
